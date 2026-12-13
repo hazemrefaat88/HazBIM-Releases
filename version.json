@@ -6,7 +6,8 @@
                              "2.5.4",
                              "2.5.5",
                              "2.6.0",
-                             "2.6.1"
+                             "2.6.1",
+		 					 "2.7.0"
                          ],
     "channel":  "stable",
     "update_message":  "HazBIM v2.6.1 is available. See the release notes for changes.",
