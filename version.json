@@ -1,26 +1,20 @@
 {
-    "latest_version":  "2.6.1",
-    "allowed_versions":  [
-		                     "2.5.2",
-                             "2.5.3",
-                             "2.5.4",
-                             "2.5.5",
-                             "2.6.0",
-                             "2.6.1",
-		 					 "2.7.0"
-                         ],
-    "channel":  "stable",
-    "update_message":  "HazBIM v2.6.1 is available. See the release notes for changes.",
-    "update_url":  "https://github.com/hazemrefaat88/HazBIM-Releases/releases/download/v2.6.1/HazBIM_Installer_v2.6.1.exe",
-    "release_notes_url":  "https://github.com/hazemrefaat88/HazBIM-Releases/releases/tag/v2.6.1",
-    "supported_revit_years":  [
-                                  2021,
-                                  2022,
-                                  2023,
-                                  2024,
-                                  2025,
-                                  2026,
-                                  2027
-                              ],
-    "sha256":  "16c379a60850fe9f4f601de421dc23f6739f03aaf00ed4b2432fa69a0d58204e"
+  "latest_version": "2.7.1",
+  "allowed_versions": [
+    "2.7.1"
+  ],
+  "channel": "stable",
+  "update_message": "HazBIM v2.7.1 is available. See the release notes for changes.",
+  "update_url": "https://github.com/hazemrefaat88/HazBIM-Releases/releases/download/v2.7.1/HazBIM_Installer_v2.7.1.exe",
+  "release_notes_url": "https://github.com/hazemrefaat88/HazBIM-Releases/releases/tag/v2.7.1",
+  "supported_revit_years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+  ],
+  "sha256": "e0494441246bfa1e55539d98db64bd87ab0dce7947c7857c7bdeddc0e3183827"
 }
