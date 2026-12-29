@@ -5,5 +5,5 @@
   "update_url": "https://github.com/hazemrefaat88/HazBIM-Releases/releases/download/v2.7.5/HazBIM_Installer_v2.7.5.exe",
   "release_notes_url": "https://github.com/hazemrefaat88/HazBIM-Releases/releases/tag/v2.7.5",
   "supported_revit_years": [2021, 2022, 2023, 2024, 2025, 2026, 2027],
-  "sha256": "4c2b0ba5518cdf2ce06ff3d6d1c0473234f0dcd8795626c801ef4abba78feeeb"
+  "sha256": "975bbedc78b547ea849303404036a60d2c2d057eceb1ef920b1348fec9212fe8"
 }
